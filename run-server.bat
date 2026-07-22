@@ -1,0 +1,9 @@
+@echo off
+echo Starting Database Server...
+start "" "C:\xampp\mysql\bin\mysqld.exe" --defaults-file="C:\xampp\mysql\bin\my.ini" --port=3307
+
+echo Starting Web Server...
+echo Opening http://localhost:8000 in your browser...
+start http://localhost:8000/
+
+"C:\xampp\php\php.exe" -S localhost:8000 -t carrental
