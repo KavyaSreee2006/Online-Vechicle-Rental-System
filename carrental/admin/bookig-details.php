@@ -173,11 +173,11 @@ foreach($results as $result)
 	<th>Total Days</th>
 	<td><?php echo htmlentities($tdays=$result->totalnodays);?></td>
 	<th>Rent Per Days</th>
-	<td><?php echo htmlentities($ppdays=$result->PricePerDay);?></td>
+	<td>₹<?php echo htmlentities($ppdays=$result->PricePerDay);?></td>
 </tr>
 <tr>
 	<th colspan="3" style="text-align:center">Grand Total</th>
-	<td><?php echo htmlentities($tdays*$ppdays);?></td>
+	<td>₹<?php echo htmlentities($tdays*$ppdays);?></td>
 </tr>
 <tr>
 <th>Booking Status</th>
